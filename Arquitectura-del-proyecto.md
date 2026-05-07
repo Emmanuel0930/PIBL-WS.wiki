@@ -106,3 +106,8 @@ Tabla estática de extensión de archivo → MIME type con búsqueda case-insens
 ## **tws_logger.c**
 
 Logger thread-safe propio del TWS, análogo al logger.c del PIBL pero completamente independiente para que los dos binarios puedan correr con sus propios archivos de log sin interferencias. Soporta los mismos cuatro niveles y una función tws_log_access() que registra cada petición con IP, método, URI, status HTTP, bytes enviados y latencia en milisegundos.
+
+---
+
+## **Diagrama Estructural**
+<img width="593" height="852" alt="Captura de pantalla 2026-05-06 193439 (1)" src="https://github.com/user-attachments/assets/e2fb45cb-de71-4276-bbda-11319751c7f9" />
